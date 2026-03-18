@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: exciting-davinci-e456709d41-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: exciting-davinci-e456709d41
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
